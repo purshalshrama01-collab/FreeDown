@@ -1,0 +1,74 @@
+<resources>
+    <string name="app_name">FreeDown</string>
+
+    <!-- About entry point -->
+    <string name="about">About</string>
+    <string name="about_title">About FreeDown</string>
+    <string name="back">Back</string>
+
+    <!-- Application information -->
+    <string name="app_category">Video Downloader</string>
+    <string name="app_description">A simple and convenient application for downloading videos through supported links.</string>
+    <string name="app_compatibility">Android 10 and above</string>
+    <string name="app_copyright">© 2026 Purshal Sharma. All rights reserved.</string>
+
+    <!-- Developer information -->
+    <string name="developer_name">Purshal Sharma</string>
+    <string name="developer_brand">Purshal.AI</string>
+    <string name="developer_instagram_handle">@purshal.ai</string>
+    <string name="developer_role">Developer</string>
+    <string name="developer_monogram">PS</string>
+    <string name="follow_on_instagram">Follow on Instagram</string>
+    <string name="instagram_content_desc">Open Purshal Sharma\'s Instagram profile (@purshal.ai)</string>
+    <string name="about_developer_text">FreeDown is developed by Purshal Sharma under the Purshal.AI identity. I am passionate about building useful applications, exploring technology and creating simple digital experiences that solve real-world problems.</string>
+
+    <!-- About screen labels -->
+    <string name="about_section_developer">About Developer</string>
+    <string name="about_section_app_details">Application Details</string>
+    <string name="about_section_more">Additional Information</string>
+    <string name="label_app_name">App Name</string>
+    <string name="label_category">Category</string>
+    <string name="label_version">Version</string>
+    <string name="label_package_name">Package Name</string>
+    <string name="label_compatibility">Compatibility</string>
+    <string name="label_developer">Developer</string>
+    <string name="label_copyright">Copyright</string>
+    <string name="version_format">v%1$s</string>
+
+    <!-- Additional information rows -->
+    <string name="open_source_licenses">Open Source Licenses</string>
+    <string name="open_source_licenses_subtitle">Third-party libraries and tools</string>
+    <string name="privacy_policy">Privacy Policy</string>
+    <string name="privacy_policy_subtitle">How your data is handled</string>
+
+    <!-- Home screen -->
+    <string name="home_tagline">Video Downloader</string>
+    <string name="home_input_label">Video Link</string>
+    <string name="home_input_hint">Paste video URL here...</string>
+    <string name="clear_text">Clear text</string>
+    <string name="paste_link">Paste Link</string>
+    <string name="quality_label">Download Quality</string>
+    <string name="quality_best">Best</string>
+    <string name="quality_720p">720p</string>
+    <string name="quality_480p">480p</string>
+    <string name="quality_mp3">MP3</string>
+    <string name="download_video">Download Video</string>
+    <string name="update_engine">Update Download Engine (yt-dlp)</string>
+    <string name="status_label">Download Status</string>
+    <string name="play_video">Play Video</string>
+    <string name="share_video">Share Video</string>
+    <string name="supported_label">Supported Platforms</string>
+    <string name="platform_youtube">YouTube</string>
+    <string name="platform_instagram">Instagram</string>
+    <string name="platform_tiktok">TikTok</string>
+    <string name="platform_facebook">Facebook</string>
+    <string name="platform_x">X (Twitter)</string>
+    <string name="platform_pinterest">Pinterest</string>
+    <string name="platform_reddit">Reddit</string>
+    <string name="platform_more">1000+ sites</string>
+
+    <!-- Open source licenses dialog -->
+    <string name="licenses_dialog_subtitle">FreeDown is built with the help of these open source projects.</string>
+    <string name="close">Close</string>
+    <string name="no_app_to_open_link">No app available to open this link.</string>
+</resources>

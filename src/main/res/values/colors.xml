@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_dark">#0F172A</color>
+    <color name="surface_dark">#1E293B</color>
+    <color name="border_dark">#334155</color>
+    <color name="accent">#3B82F6</color>
+    <color name="btn_secondary">#334155</color>
+    <color name="text_primary">#F8FAFC</color>
+    <color name="text_secondary">#94A3B8</color>
+    <color name="white">#FFFFFF</color>
+
+    <!-- About screen palette -->
+    <color name="text_body">#CBD5E1</color>
+    <color name="text_tertiary">#7C8BA1</color>
+    <color name="accent_light">#93C5FD</color>
+    <color name="violet">#8B5CF6</color>
+    <color name="violet_light">#C4B5FD</color>
+    <color name="pink">#EC4899</color>
+    <color name="divider">#273449</color>
+    <color name="card_border">#2C3B55</color>
+    <color name="surface_elevated">#27364F</color>
+    <color name="input_bg">#121C30</color>
+    <color name="input_stroke">#2E3E5A</color>
+    <color name="chip_bg">#1B2740</color>
+    <color name="chip_stroke">#2E3E5A</color>
+    <color name="progress_track">#243149</color>
+
+    <!-- Instagram brand gradient -->
+    <color name="instagram_start">#8134AF</color>
+    <color name="instagram_center">#DD2A7B</color>
+    <color name="instagram_end">#F77737</color>
+</resources>

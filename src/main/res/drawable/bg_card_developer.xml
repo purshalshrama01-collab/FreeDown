@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Gradient border -->
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:angle="0"
+                android:startColor="#3B82F6"
+                android:centerColor="#8B5CF6"
+                android:endColor="#DD2A7B" />
+            <corners android:radius="24dp" />
+        </shape>
+    </item>
+    <!-- Inner card surface -->
+    <item
+        android:bottom="1.5dp"
+        android:left="1.5dp"
+        android:right="1.5dp"
+        android:top="1.5dp">
+        <shape android:shape="rectangle">
+            <gradient
+                android:angle="315"
+                android:startColor="#1C2B4A"
+                android:centerColor="#19243C"
+                android:endColor="#1C2136" />
+            <corners android:radius="22.5dp" />
+        </shape>
+    </item>
+</layer-list>
